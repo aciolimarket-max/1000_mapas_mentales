@@ -1,0 +1,475 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Explora una colección de 1000 mapas mentales de inglés, organizada en seis rutas desde A1 hasta C2.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#142821">
+  <title>Atlas Visual de Inglés · 1000 mapas mentales</title>
+  <style>
+:root{
+  color-scheme:light;
+  --forest:#142821;--forest-deep:#102019;--green:#245647;--mint:#e4f0e9;
+  --lime:#dcf183;--paper:#f7f8f2;--white:#fff;--ink:#182c25;--muted:#52635a;
+  --line:#dce4dc;--heading:Georgia,'Times New Roman',serif;--body:Inter,'Segoe UI',system-ui,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.62 var(--body)}
+h1,h2,h3,p,figure,blockquote{margin:0}
+h1,h2{font-family:var(--heading);font-weight:500;letter-spacing:-.045em;line-height:1.01;text-wrap:balance}
+h1{font-size:clamp(3.15rem,6.15vw,6.15rem)}
+h2{font-size:clamp(2.4rem,4.6vw,4.1rem)}
+h3{font-size:1.14rem;line-height:1.3}
+a{color:inherit;text-underline-offset:.24em}
+button{font:inherit;cursor:pointer;color:inherit}
+button:focus-visible,a:focus-visible,[tabindex]:focus-visible,summary:focus-visible{outline:3px solid #a26ad5;outline-offset:4px}
+[hidden]{display:none!important}
+.wrap{width:min(1120px,calc(100% - 56px));margin-inline:auto}
+.skip{position:fixed;z-index:5;inset:12px auto auto 12px;background:#fff;padding:8px 14px;transform:translateY(-150%)}
+.skip:focus{transform:none}
+.header{background:var(--forest);color:var(--white);border-bottom:1px solid #ffffff28}
+.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:inline-flex;align-items:center;gap:.24em;text-decoration:none;font-size:1.22rem;font-weight:750;letter-spacing:-.04em;white-space:nowrap}
+.brand .mark{margin-right:.4em}
+.brand>span:last-child{font-weight:400}
+.mark{width:34px;height:34px;display:inline-grid;place-items:center;font-size:1.3rem;border-radius:50%;background:var(--lime);color:var(--forest);flex:none}
+.nav nav{display:flex;gap:clamp(14px,3.5vw,45px);align-items:center}
+.nav nav a{text-decoration:none;color:#dce9e1;font-size:.93rem}
+.nav nav a:hover,.plain:hover{text-decoration:underline}
+.button{display:inline-flex;justify-content:center;align-items:center;padding:14px 23px;border-radius:8px;background:var(--lime);color:var(--forest-deep);font-weight:800;text-decoration:none;text-align:center;line-height:1.3;min-height:48px;transition:background .2s,transform .2s}
+.button:hover{background:#e9f8af;transform:translateY(-2px)}
+.button-small{padding:9px 16px;min-height:40px;font-size:.9rem}
+.hero{background:var(--forest);color:var(--white);overflow:clip}
+.hero-grid{display:grid;justify-items:center;gap:20px;text-align:center;padding-block:54px 46px}
+.hero h1{max-width:920px;margin:14px auto 17px;font-size:clamp(3rem,6.6vw,5.55rem)}
+.hero-copy .eyebrow{justify-content:center}
+.hero em{color:var(--lime);font-weight:400}
+.hero-copy>p:not(.eyebrow){margin-inline:auto;max-width:610px;color:#d7e5dc;font-size:1.125rem}
+.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:.875rem;font-weight:780;color:var(--green);display:flex;align-items:center;gap:8px}
+.eyebrow>span{height:8px;width:8px;border-radius:100%;background:currentColor;display:inline-block}
+.hero .eyebrow,.offer-band .eyebrow{color:var(--lime)}
+.actions{display:flex;flex-wrap:wrap;gap:18px 22px;align-items:center;margin-block:30px 20px}
+.plain{text-decoration:none;font-weight:700;font-size:.96rem}
+.hero-copy .hero-note:not(.eyebrow){font-size:.9rem;margin-top:13px}
+.hero-actions{justify-content:center;margin-block:0}
+.hero-note b{color:var(--lime);padding-inline:4px}
+.cover-scene{display:grid;place-items:center;position:relative;isolation:isolate;aspect-ratio:1.11;min-width:0;width:min(100%,400px);text-align:left}
+.orbit{position:absolute;border:1px solid #afcfab45;border-radius:50%;width:90%;aspect-ratio:1;transform:rotate(-23deg) scaleY(.68);z-index:-1}
+.orbit-two{width:100%;transform:rotate(34deg) scaleY(.83)}
+.cover-front,.cover-back{position:absolute;border-radius:5px 13px 13px 5px;aspect-ratio:.725;box-shadow:0 16px 32px #080e0b54}
+.cover-front{inset:7% auto auto 15%;width:54%;background:#ebeedc;color:#173b30;transform:rotate(-10deg);padding:7% 5% 4% 7%;border-left:8px solid #bfc9a8;display:flex;flex-direction:column}
+.cover-brand{font-size:clamp(.51rem,1vw,.76rem);font-weight:850;letter-spacing:.13em}
+.cover-title{font:500 clamp(1.8rem,3.65vw,2.7rem)/.96 var(--heading);letter-spacing:-.055em;margin-block:11% 7%}
+.cover-title span{color:#497e69}
+.cover-back{inset:12% 5% auto auto;width:53%;background:#aebee7;color:#18304b;transform:rotate(13deg);padding:7%;border-left:7px solid #95a7d0}
+.cover-back small{font-size:clamp(.5rem,1vw,.74rem);font-weight:800;letter-spacing:.1em}
+.cover-back strong{font:500 clamp(1.55rem,3.3vw,2.9rem)/.95 var(--heading);display:block;margin-top:15%}
+.cover-mini{display:grid;gap:6px;margin-top:13%;font-size:.75rem}
+.cover-mini span{background:#e6eafb;padding:4px 9px;border-radius:6px}
+.cover-graphic{position:relative;width:82%;margin:auto;display:grid;place-items:center;aspect-ratio:1.24}
+.cover-graphic b{background:var(--forest);color:var(--lime);display:grid;place-items:center;width:34%;aspect-ratio:1;border-radius:50%;font-size:clamp(.75rem,2vw,1.4rem);z-index:1}
+.cover-graphic i{width:11%;aspect-ratio:1;display:block;border-radius:50%;position:absolute;background:#538675;top:6%;left:9%}
+.cover-graphic i:nth-child(2){top:7%;left:79%;background:#e5a579}
+.cover-graphic i:nth-child(3){top:79%;left:8%;background:#a8bde9}
+.cover-graphic i:nth-child(4){top:80%;left:84%;background:#8fa341}
+.cover-graphic::before,.cover-graphic::after{content:"";width:91%;height:1px;background:#739585;position:absolute;transform:rotate(42deg)}
+.cover-graphic::after{transform:rotate(-39deg)}
+.cover-foot{display:flex;justify-content:space-between;gap:8px;font-size:clamp(.47rem,1vw,.66rem);font-weight:800;border-top:1px solid #a9b49f;padding-top:8%;letter-spacing:.075em}
+.scene-label{position:absolute;bottom:3%;right:7%;font-size:.82rem;font-weight:780;letter-spacing:.12em;background:#273e35;color:#edf8e9;padding:6px 13px;border-radius:999px}
+.scene-label span{color:var(--lime)}
+.stat-strip{background:var(--lime);color:var(--forest)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);padding-block:24px}
+.stats>div{border-left:1px solid #273b2850;padding-inline:24px;display:grid}
+.stats>div:first-child{border:0;padding-left:0}
+.stats strong{font:500 clamp(1.8rem,3.1vw,2.6rem)/1.15 var(--heading)}
+.stats span{font-size:.94rem}
+.section{padding-block:88px}
+.section h2{margin-block:10px 12px}
+.intro{color:var(--muted);max-width:670px;margin-bottom:28px}
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:30px}
+.map-open{display:block;width:100%;height:100%;text-align:left;background:#fff;border:1px solid var(--line);border-radius:13px;padding:9px;transition:box-shadow .2s,border-color .2s}
+.map-open:hover{box-shadow:0 9px 24px #17362e15;border-color:#7eaa94}
+.diagram{min-height:212px;padding:17px 12px;border-radius:7px;background:var(--tint);display:grid;align-content:center;gap:18px;text-align:center;background-image:radial-gradient(#29413128 1px,transparent 1px);background-size:12px 12px}
+.menta{--tint:#e1eee1;--core:#245647}.lavanda{--tint:#ece8fc;--core:#493b76}.melocoton{--tint:#faebdc;--core:#78482e}
+.diagram-core{display:table;margin:auto;background:var(--core);color:#fff;padding:5px 12px;border-radius:999px;font-weight:740;position:relative}
+.branches{display:grid;grid-template-columns:1fr 1fr;gap:7px;position:relative}
+.branches::before{content:"";position:absolute;top:-18px;left:50%;height:18px;border-left:1px solid var(--core)}
+.branches .branch{background:#ffffffea;border:1px solid #ffffff;border-radius:5px;padding:6px;line-height:1.34;overflow-wrap:anywhere}
+.branches span,.branches strong{display:block;font-size:.81rem}
+.branches span{color:var(--muted)}
+.branches strong{font-weight:770}
+.map-caption{display:flex;justify-content:space-between;align-items:center;margin:10px 5px 3px;gap:10px}
+.map-caption strong,.map-caption small{display:block}
+.map-caption small{font-size:.84rem;color:var(--green)}
+.zoom,.close{width:36px;height:36px;flex:none;display:grid;place-items:center;border-radius:50%;background:var(--mint);border:0;font-size:1.35rem}
+.pager{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.pager button{background:transparent;border:1px solid var(--line);border-radius:999px;min-height:44px;padding:6px 14px;font-size:.9rem;font-weight:650}
+.pager [aria-pressed=true]{background:var(--green);color:#fff;border-color:var(--green)}
+.practice-band,.faq-band{background:var(--mint)}
+.practice{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.practice-card{background:#fff;border:1px solid var(--line);padding:20px;border-radius:10px}
+.practice-card>p{color:var(--muted);margin-top:7px}
+.practice-card details{margin-top:9px;padding-bottom:0;border:0}
+.practice-card summary{color:var(--green)}
+.practice-card [lang=en]{font-weight:750;color:var(--ink)}
+#muestras>h2,.practice-band h2,#rutas>h2,#extras>h2{text-align:center}
+#muestras>.eyebrow,.practice-band .eyebrow,#rutas>.eyebrow,#extras>.eyebrow{justify-content:center}
+#muestras>.intro,.practice-band .intro,#rutas>.intro{margin-inline:auto;text-align:center}
+.pager{justify-content:center}
+.route-layout{display:grid;grid-template-columns:minmax(220px, .68fr) 1.55fr;gap:24px;margin-top:30px}
+#route-tabs{display:grid;gap:7px;align-content:start}
+#route-tabs button{display:grid;grid-template-columns:78px 1fr;align-items:center;gap:8px;min-height:53px;text-align:left;border:1px solid var(--line);background:#fff;border-radius:7px;padding:9px 13px;font-size:.94rem}
+#route-tabs button span{color:var(--green);font-size:.87rem;font-weight:750}
+#route-tabs [aria-selected=true]{background:var(--forest);color:#fff;border-color:var(--forest)}
+#route-tabs [aria-selected=true] span{color:var(--lime)}
+#route-panels{background:#fff;border:1px solid var(--line);padding:29px 35px;border-radius:10px}
+#route-panels h3{font:500 clamp(1.8rem,3vw,2.7rem)/1.1 var(--heading);margin:7px 0}
+.topics{margin:22px 0 0}
+.topics div{border-top:1px solid var(--line);padding-block:11px}
+.topics dt{font-weight:800}
+.topics dd{margin:0;color:var(--muted)}
+.audience-band{background:#eeeff9}
+.audience-layout,.faq-layout{display:grid;grid-template-columns:.75fr 1.25fr;gap:45px}
+.audience{display:grid;grid-template-columns:repeat(2,1fr);gap:23px 18px}
+.audience article{border-top:1px solid #aeb5cf;padding-top:13px}
+.audience p,.bonus p,.steps p,.practice-card>p{color:var(--muted);margin-top:6px}
+.bonuses{display:grid;grid-template-columns:1fr 1fr;gap:11px;margin-top:28px}
+.bonus{display:grid;grid-template-columns:76px 1fr;gap:15px;align-items:center;padding:16px;border:1px solid var(--line);border-radius:8px;background:#fff}
+.bonus-symbol{display:grid;place-items:center;background:#e5efc4;color:#31422b;border-radius:5px;width:76px;aspect-ratio:1;font:500 1.45rem var(--heading)}
+.bonus:nth-child(2n) .bonus-symbol{background:#e9e3f8;color:#523f77}
+.bonus .eyebrow{font-size:.84rem;margin:0 0 3px;color:var(--green)}
+.offer-band{background:var(--forest);color:#fff}
+.offer-layout{display:grid;grid-template-columns:1.12fr .88fr;gap:50px;align-items:center}
+.checklist{margin:24px 0 0;padding:0;list-style:none}
+.checklist li{display:flex;gap:10px;align-items:baseline;padding-block:6px;border-bottom:1px solid #ffffff24;color:#e6eee7}
+.checklist li::before{content:"✓";color:var(--lime);font-weight:800}
+.price-card{background:#fff;color:var(--ink);padding:30px;border-radius:14px}
+.price-card .eyebrow{color:var(--green);letter-spacing:.09em}
+.price{font:500 clamp(3.8rem,7vw,6.8rem)/1.1 var(--heading);letter-spacing:-.07em;white-space:nowrap}
+.price small{font-size:.48em}
+.price-card .button{margin:18px 0 10px;width:100%}
+.fine{font-size:.88rem;color:var(--muted)}
+.steps{margin:26px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.steps li{background:#fff;border:1px solid var(--line);border-radius:10px;padding:19px}
+.steps span{display:grid;place-items:center;width:36px;height:36px;background:var(--lime);border-radius:50%;font-weight:780;margin-bottom:10px}
+details{border-bottom:1px solid #bacdc0;padding:12px 0}
+summary{display:flex;justify-content:space-between;gap:10px;align-items:center;cursor:pointer;font-weight:760;list-style:none;min-height:36px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.3rem;font-weight:600}
+details[open] summary::after{content:"−"}
+details p{color:var(--muted);padding:5px 24px 4px 0}
+.closing{background:var(--lime);padding-block:54px}
+.closing-inner{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.closing h2{font-size:clamp(2.2rem,4vw,3.4rem)}
+.closing p{margin-top:9px}
+.closing .button{background:var(--forest);color:#fff;flex:none}
+.closing .button:hover{background:var(--green)}
+.footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 25px;padding-block:27px}
+.footer p,.footer>a:last-child{font-size:.88rem;color:var(--muted)}
+dialog{border:0;border-radius:14px;color:var(--ink);padding:20px;width:min(580px,calc(100% - 28px));max-height:calc(100% - 28px);box-shadow:0 22px 60px #0004}
+dialog::backdrop{background:#0a201ad4}
+.dialog-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:15px}
+.dialog-top h2{font-size:clamp(1.65rem,4.6vw,2.8rem);text-wrap:initial}
+#dialog-content .diagram{padding:25px 14px;min-height:250px}
+#dialog-content .branches .branch{padding:12px 6px}
+#dialog-content .branches span,#dialog-content .branches strong{font-size:.95rem}
+@media(max-width:850px){
+  .hero-grid{min-height:0;padding-block:52px;gap:12px}
+  .section{padding-block:65px}
+  .offer-layout,.audience-layout,.faq-layout{gap:28px}
+}
+@media(max-width:680px){
+  .wrap{width:calc(100% - 32px)}
+  .nav{min-height:65px}
+  .nav nav{display:none}
+  .hero-grid,.audience-layout,.offer-layout,.faq-layout,.route-layout{grid-template-columns:1fr}
+  .hero-grid{padding-block:38px 32px}
+  .hero h1{margin-block:12px 16px}
+  .cover-scene{width:min(100%,390px);margin-inline:auto}
+  .cover-title{font-size:clamp(1.5rem,7vw,2.65rem)}
+  .cover-back strong{font-size:clamp(1.55rem,7vw,2.7rem)}
+  .cover-brand,.cover-foot,.cover-back small{font-size:clamp(.5rem,2vw,.7rem)}
+  .stat-strip .stats{grid-template-columns:1fr 1fr;gap:12px;padding-block:16px}
+  .stats>div{padding-inline:12px}
+  .stats>div:nth-child(3){border:0;padding-left:0}
+  .gallery,.bonuses,.steps,.practice{grid-template-columns:1fr}
+  .diagram{min-height:180px}
+  .section{padding-block:50px}
+  .route-layout{gap:12px}
+  #route-panels{padding:20px}
+  .audience{gap:18px 12px}
+  .price-card{padding:22px}
+  .closing-inner{display:grid;justify-items:start}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+  </style>
+  <!-- Meta Pixel Code -->
+  <script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '1843653600092932');
+  fbq('track', 'PageView');
+  </script>
+  <!-- End Meta Pixel Code -->
+</head>
+<body>
+<noscript><img height="1" width="1" alt="" style="display:none"
+  src="https://www.facebook.com/tr?id=1843653600092932&amp;ev=PageView&amp;noscript=1"></noscript>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="header">
+  <div class="wrap nav">
+    <a class="brand" href="#inicio"><span class="mark" aria-hidden="true">✳</span> Atlas<span>Visual</span></a>
+    <nav aria-label="Menú principal"><a href="#muestras">Mapas</a><a href="#rutas">Niveles</a><a href="#preguntas">Preguntas</a></nav>
+    <a class="button button-small" href="#coleccion">Ver colección</a>
+  </div>
+</header>
+<main id="contenido">
+  <section class="hero" id="inicio">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> Inglés de A1 a C2</p>
+        <h1>1000 mapas mentales para <em>aprender inglés.</em></h1>
+        <p>Estudia gramática, vocabulario y conversación con esquemas que puedes repasar en tu pantalla o imprimir.</p>
+
+        <p class="hero-note">PDF imprimible <b>·</b> 6 rutas de estudio <b>·</b> 5 extras</p>
+      </div>
+      <div class="cover-scene" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="cover-back"><small>MAPA DE GRAMÁTICA</small><strong>Present<br>Simple</strong><div class="cover-mini"><span>Routine</span><span>Facts</span><span>Habits</span></div></div>
+        <div class="cover-front"><span class="cover-brand">✳ ATLAS VISUAL</span><div class="cover-title">Atlas visual<br>de inglés<span>.</span></div><div class="cover-graphic"><i></i><i></i><i></i><i></i><b>EN</b></div><div class="cover-foot"><span>1000 MAPAS MENTALES</span><span>A1 — C2</span></div></div>
+        <div class="scene-label">PDF <span>•</span> A1 — C2</div>
+      </div>
+      <div class="actions hero-actions"><a class="button" href="https://pay.cakto.com.br/3dvexum_1387333">Comprar por USD 9,90</a><a class="plain" href="#muestras">Explorar los mapas</a></div>
+    </div>
+  </section>
+  <div class="stat-strip"><div class="wrap stats"><div><strong>1000</strong><span>mapas mentales</span></div><div><strong>6</strong><span>rutas de estudio</span></div><div><strong>A1–C2</strong><span>del nivel inicial al avanzado</span></div><div><strong>5</strong><span>recursos extra</span></div></div></div>
+  <section class="section wrap" id="muestras" aria-labelledby="samples-title">
+    <p class="eyebrow"><span></span> Ejemplos de estudio</p><h2 id="samples-title">Así se ve un mapa mental</h2>
+    <p class="intro">Explora ejemplos ilustrativos de gramática, vocabulario y conversación. Selecciona un mapa para leerlo en grande.</p>
+    <div class="gallery" id="gallery"></div>
+    <div class="pager" id="gallery-pages" aria-label="Temas de las muestras"></div>
+  </section>
+  <section class="section practice-band" id="practica">
+    <div class="wrap">
+      <p class="eyebrow"><span></span> Una prueba rápida</p><h2>Del mapa a una conversación</h2>
+      <p class="intro">Lee una situación y prueba a responder en inglés. Abre la tarjeta para comparar tu respuesta con un ejemplo.</p>
+      <div class="practice" id="practice"></div>
+    </div>
+  </section>
+  <section class="section wrap" id="rutas">
+    <p class="eyebrow"><span></span> Programa de estudio</p><h2>Encuentra tu punto de partida</h2>
+    <p class="intro">Selecciona una de las seis rutas para ver los temas que puedes practicar en ese nivel.</p>
+    <div class="route-layout"><div id="route-tabs" role="tablist" aria-label="Rutas de inglés" aria-orientation="vertical"></div><div id="route-panels"></div></div>
+  </section>
+  <section class="section audience-band">
+    <div class="wrap audience-layout">
+      <div><p class="eyebrow"><span></span> Para quién es</p><h2>Estudia a tu ritmo</h2></div>
+      <div class="audience">
+        <article><h3>Empiezas desde cero</h3><p>Aprende cómo presentarte, hacer preguntas sencillas y construir tus primeras frases.</p></article>
+        <article><h3>Tienes poco tiempo</h3><p>Repasa un tema por vez desde el móvil, la tableta o el ordenador.</p></article>
+        <article><h3>Prefieres aprender con ejemplos</h3><p>Relata experiencias y practica situaciones cotidianas, como pedir indicaciones o hacer un pedido.</p></article>
+        <article><h3>Quieres pasar de lo básico</h3><p>Amplía tu vocabulario y aprende a expresar opiniones y adaptar el tono.</p></article>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap" id="extras">
+    <p class="eyebrow"><span></span> Incluidos con la colección</p><h2>Cinco extras para seguir practicando</h2>
+    <div class="bonuses" id="bonuses"></div>
+  </section>
+  <section class="section offer-band" id="coleccion">
+    <div class="wrap offer-layout">
+      <div><p class="eyebrow"><span></span> Colección completa</p><h2>Todo lo que hay en el Atlas</h2><ul class="checklist" id="offer-items"></ul></div>
+      <div class="price-card"><p class="eyebrow">Atlas Visual de Inglés</p><strong class="price"><small>USD</small> 9,90</strong><p>Un recorrido visual por los fundamentos, la gramática y la conversación.</p><a class="button" href="https://pay.cakto.com.br/3dvexum_1387333">Comprar por USD 9,90</a></div>
+    </div>
+  </section>
+  <section class="section wrap" aria-labelledby="delivery-title">
+    <p class="eyebrow"><span></span> Formato digital</p><h2 id="delivery-title">¿Cómo puedes usar los mapas?</h2>
+    <ol class="steps">
+      <li><span>1</span><h3>Elige un tema</h3><p>Entra por tu nivel o busca un tema concreto que quieras repasar.</p></li>
+      <li><span>2</span><h3>Lee y practica</h3><p>Observa cómo se conectan las ideas y crea una frase siguiendo el ejemplo.</p></li>
+      <li><span>3</span><h3>Repasa en pantalla o en papel</h3><p>Usa los mapas en el móvil, la tableta o el ordenador, o imprímelos para estudiar.</p></li>
+    </ol>
+  </section>
+  <section class="section faq-band" id="preguntas">
+    <div class="wrap faq-layout"><div><p class="eyebrow"><span></span> Sobre el Atlas</p><h2>Preguntas frecuentes</h2></div><div id="faq"></div></div>
+  </section>
+  <section class="closing">
+    <div class="wrap closing-inner"><div><h2>Empieza por el mapa que necesitas.</h2><p>1000 mapas para volver a los temas de inglés cuando quieras.</p></div><a class="button" href="https://pay.cakto.com.br/3dvexum_1387333">Comprar por USD 9,90</a></div>
+  </section>
+</main>
+<footer class="wrap footer">
+  <a class="brand" href="#inicio"><span class="mark" aria-hidden="true">✳</span> Atlas<span>Visual</span></a>
+  <a href="#contenido">Volver al inicio</a>
+</footer>
+<dialog id="map-dialog" aria-labelledby="map-dialog-title">
+  <div class="dialog-top"><h2 id="map-dialog-title"></h2><form method="dialog"><button class="close" aria-label="Cerrar mapa" autofocus>×</button></form></div>
+  <div id="dialog-content"></div>
+</dialog>
+<noscript><p class="wrap">Activa JavaScript para explorar los mapas, los ejercicios y los niveles.</p></noscript>
+<script>
+const maps = [
+  ['A1', 'El verbo to be', 'to be', 'menta', [
+    ['Afirmación', 'I am ready.'], ['Negación', 'She is not here.'], ['Pregunta', 'Are you tired?'], ['Contracción', 'They’re students.']]],
+  ['A1–A2', 'Artículos en inglés', 'a · an · the', 'lavanda', [
+    ['Sonido consonante', 'a university'], ['Sonido vocálico', 'an hour'], ['Algo específico', 'the blue door'], ['En general', 'Books are useful.']]],
+  ['A2–B1', 'Presente simple', 'present simple', 'melocoton', [
+    ['Rutina', 'I walk to school.'], ['He / she / it', 'She works here.'], ['Negación', 'We don’t drive.'], ['Pregunta', 'Do you live here?']]],
+  ['B1', 'En el aeropuerto', 'at the airport', 'menta', [
+    ['Facturación', 'Can I check this bag?'], ['Puerta', 'Where is gate 12?'], ['Embarque', 'When does boarding start?'], ['Equipaje', 'Where is baggage claim?']]],
+  ['B1–B2', 'Cómo dar tu opinión', 'giving opinions', 'lavanda', [
+    ['Opinión', 'In my view…'], ['Acuerdo', 'I agree with you.'], ['Matiz', 'That said…'], ['Ejemplo', 'For instance…']]],
+  ['B2–C2', 'Phrasal verbs', 'phrasal verbs', 'melocoton', [
+    ['Encontrar por casualidad', 'come across'], ['Idear', 'come up with'], ['Posponer', 'put off'], ['Resolver', 'sort out']]]
+];
+
+const practice = [
+  ['Presentarte', '¿Cómo dirías que estás aquí para tu primera clase?', 'Hi, I’m here for my first class.', 'Hola, estoy aquí para mi primera clase.'],
+  ['Pedir una bebida', 'Estás en una cafetería. Pide un vaso de agua.', 'Could I have a glass of water, please?', '¿Podría tomar un vaso de agua, por favor?'],
+  ['Dar tu opinión', 'Explica que prefieres la primera opción.', 'In my view, the first option works better.', 'En mi opinión, la primera opción funciona mejor.']
+];
+
+const routes = [
+  ['Fundamentos', 'A1', 'Construye tus primeras frases.', [
+    ['Primeras palabras', 'Alfabeto, números, horas, colores y calendario.'],
+    ['Gramática básica', 'Pronombres personales, verbo to be, artículos y plurales.'],
+    ['Primeras conversaciones', 'Saludos, presentaciones y preguntas con what, where y who.']]],
+  ['Construcción de frases', 'A1–A2', 'Combina palabras para decir lo que quieres.', [
+    ['Orden de las palabras', 'Afirmaciones, negaciones y preguntas.'],
+    ['Lugar, tiempo y posesión', 'Preposiciones, posesivos y demostrativos.'],
+    ['Errores comunes', 'Concordancia, tercera persona del singular y traducción literal.']]],
+  ['Tiempos verbales', 'A2–B1', 'Cuenta lo que haces, lo que pasó y lo que vas a hacer.', [
+    ['Presente', 'Presente simple, presente continuo y adverbios de frecuencia.'],
+    ['Pasado', 'Pasado simple y continuo, verbos regulares e irregulares.'],
+    ['Futuro y experiencias', 'Will, going to e introducción al present perfect.']]],
+  ['Conversación', 'B1', 'Practica inglés para situaciones cotidianas.', [
+    ['La vida diaria', 'Compras, restaurantes e indicaciones.'],
+    ['Viajes y trabajo', 'Aeropuertos, hoteles, reuniones y correos breves.'],
+    ['Conversaciones informales', 'Invita, responde y mantén el diálogo.']]],
+  ['Autonomía', 'B1–B2', 'Expresa tus ideas con más precisión.', [
+    ['Opinión y argumentos', 'Explica tus razones y expresa acuerdo o desacuerdo.'],
+    ['Gramática intermedia', 'Comparativos, superlativos, primer condicional y verbos modales.'],
+    ['Fluidez', 'Conectores, reformulación y expresiones para ganar tiempo.']]],
+  ['Inglés avanzado', 'B2–C2', 'Adapta tu tono al contexto y al interlocutor.', [
+    ['Inglés idiomático', 'Phrasal verbs avanzados, expresiones y colocaciones.'],
+    ['Registro y contexto', 'Inglés formal, informal y profesional.'],
+    ['Comunicación avanzada', 'Persuasión, negociación, presentaciones y debates.']]]
+];
+
+const bonuses = [
+  ['Falsos amigos español–inglés', 'Distingue palabras parecidas con significados diferentes, como actual y actually.', 'ES / EN'],
+  ['Pronunciación británica', 'Repasa sonidos frecuentes y cómo se pronuncian en el inglés británico.', 'GB'],
+  ['120 phrasal verbs esenciales', 'Estudia combinaciones de verbos y partículas que aparecen en conversaciones reales.', '120'],
+  ['250 frases para situaciones reales', 'Ten a mano expresiones para viajar, trabajar o pedir ayuda.', '250'],
+  ['Planificador de 30 días', 'Organiza los temas que quieres repasar y registra tu progreso.', '30']
+];
+
+const faq = [
+  ['¿Necesito saber inglés para empezar?', 'Puedes empezar desde A1 con vocabulario, frases sencillas y el verbo to be.'],
+  ['¿Recibiré un libro físico?', 'Los mapas están pensados para consultarse en PDF y se pueden imprimir.'],
+  ['¿Lo puedo usar desde el móvil?', 'Sí. Los PDF se pueden abrir en un móvil, una tableta o un ordenador.'],
+  ['¿Cómo se estudia con los mapas?', 'Cada mapa agrupa ideas en torno a un tema. Repasa la regla, lee los ejemplos y vuelve a consultar el esquema cuando lo necesites.'],
+  ['¿Qué niveles cubre el Atlas?', 'Las seis rutas van de A1 a C2, con temas de gramática, vocabulario y conversación.'],
+  ['¿Dónde puedo ver un ejemplo?', 'En la galería puedes ampliar cada ejemplo de gramática, conversación o vocabulario.'],
+  ['¿Ya puedo comprar la colección?', 'Sí. Selecciona «Comprar por USD 9,90» para continuar al pago en Cakto.']
+];
+
+function mapDiagram(map) {
+  const [, , keyword, color, branches] = map;
+  return `<span class="diagram ${color}"><span class="diagram-core" lang="en">${keyword}</span>
+    <span class="branches">${branches.map(([label, example]) => `<span class="branch"><span>${label}</span><strong lang="en">${example}</strong></span>`).join('')}</span>
+  </span>`;
+}
+
+const gallery = document.querySelector('#gallery');
+const galleryPages = document.querySelector('#gallery-pages');
+const dialog = document.querySelector('#map-dialog');
+
+function renderGallery(page) {
+  gallery.innerHTML = maps.slice(page * 3, page * 3 + 3).map((map, index) => `
+    <article class="map-card">
+      <button type="button" data-map="${page * 3 + index}" class="map-open">
+        ${mapDiagram(map)}
+        <span class="map-caption"><span><small>${map[0]}</small><strong>${map[1]}</strong></span><span class="zoom" aria-hidden="true">+</span></span>
+      </button>
+    </article>`).join('');
+  galleryPages.querySelectorAll('button').forEach((button, index) => {
+    button.setAttribute('aria-pressed', String(page === index));
+  });
+}
+
+galleryPages.innerHTML = '<button type="button" data-page="0">Gramática</button><button type="button" data-page="1">Conversación y vocabulario</button>';
+galleryPages.addEventListener('click', event => {
+  const button = event.target.closest('[data-page]');
+  if (button) renderGallery(Number(button.dataset.page));
+});
+gallery.addEventListener('click', event => {
+  const button = event.target.closest('[data-map]');
+  if (!button) return;
+  const map = maps[Number(button.dataset.map)];
+  document.querySelector('#map-dialog-title').textContent = map[1];
+  document.querySelector('#dialog-content').innerHTML = mapDiagram(map);
+  dialog.showModal();
+});
+dialog.addEventListener('click', event => {
+  if (event.target === dialog) dialog.close();
+});
+renderGallery(0);
+
+document.querySelector('#practice').innerHTML = practice.map(([title, prompt, answer, translation]) => `
+  <article class="practice-card"><h3>${title}</h3><p>${prompt}</p>
+    <details><summary>Ver respuesta</summary><p lang="en">${answer}</p><p>${translation}</p></details>
+  </article>`).join('');
+
+const tabs = document.querySelector('#route-tabs');
+const panels = document.querySelector('#route-panels');
+tabs.innerHTML = routes.map(([name, level], index) => `
+  <button role="tab" type="button" id="route-${index}" aria-controls="panel-${index}" data-route="${index}"><span>${level}</span><strong>${name}</strong></button>`).join('');
+panels.innerHTML = routes.map(([name, level, goal, topics], index) => `
+  <article role="tabpanel" id="panel-${index}" aria-labelledby="route-${index}" tabindex="0">
+    <p class="eyebrow">${level}</p><h3>${name}</h3><p>${goal}</p>
+    <dl class="topics">${topics.map(([title, detail]) => `<div><dt>${title}</dt><dd>${detail}</dd></div>`).join('')}</dl>
+  </article>`).join('');
+
+const routeButtons = [...tabs.querySelectorAll('button')];
+function selectRoute(active) {
+  routeButtons.forEach((button, index) => {
+    const selected = index === active;
+    button.setAttribute('aria-selected', String(selected));
+    button.tabIndex = selected ? 0 : -1;
+    document.getElementById(`panel-${index}`).hidden = !selected;
+  });
+}
+tabs.addEventListener('click', event => {
+  const button = event.target.closest('[data-route]');
+  if (button) selectRoute(Number(button.dataset.route));
+});
+tabs.addEventListener('keydown', event => {
+  const button = event.target.closest('[data-route]');
+  const offsets = {ArrowDown: 1, ArrowUp: -1};
+  if (!button || !['ArrowDown', 'ArrowUp', 'Home', 'End'].includes(event.key)) return;
+  event.preventDefault();
+  let next = 0;
+  if (event.key === 'End') next = routes.length - 1;
+  if (event.key in offsets) next = (Number(button.dataset.route) + offsets[event.key] + routes.length) % routes.length;
+  selectRoute(next);
+  routeButtons[next].focus();
+});
+selectRoute(0);
+
+document.querySelector('#bonuses').innerHTML = bonuses.map(([title, detail, symbol], index) => `
+  <article class="bonus"><span class="bonus-symbol" aria-hidden="true">${symbol}</span><div><p class="eyebrow">Extra ${index + 1}</p><h3>${title}</h3><p>${detail}</p></div></article>`).join('');
+document.querySelector('#offer-items').innerHTML = ['1000 mapas mentales en PDF', ...bonuses.map(([title]) => title)]
+  .map(item => `<li>${item}</li>`).join('');
+document.querySelector('#faq').innerHTML = faq.map(([question, answer]) => `
+  <details name="preguntas"><summary>${question}</summary><p>${answer}</p></details>`).join('');
+</script>
+</body>
+</html>
